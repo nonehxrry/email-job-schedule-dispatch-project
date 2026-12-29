@@ -4,6 +4,7 @@ const path = require('path');
 
 
 // Ensure DATABASE_URL is set
+
 if (!process.env.DATABASE_URL) {
   process.env.DATABASE_URL = 'file:./dev.db';
 }
