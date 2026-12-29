@@ -9,6 +9,7 @@ if (!process.env.DATABASE_URL) {
   process.env.DATABASE_URL = 'file:./dev.db';
 }
 
+
 // Create a local .env file in backend directory if it does not exist
 const envPath = path.resolve(__dirname, '../.env');
 if (!fs.existsSync(envPath)) {
